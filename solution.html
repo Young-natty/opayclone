@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solutions — OPay Business</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="opay-navbar" id="opayNavbar">
+    <div class="opay-container opay-nav-inner">
+      <a href="index.html" class="opay-brand" aria-label="OPay Business Home">
+        <span class="opay-brand-ring" aria-hidden="true"></span>
+        <span class="opay-brand-word">Pay</span>
+        <span class="opay-brand-tag">Business</span>
+      </a>
+
+      <nav class="opay-nav-menu" id="opayNavMenu" aria-label="Primary Navigation">
+        <a href="index.html" class="opay-nav-item">Home</a>
+        <a href="payment.html" class="opay-nav-item">Payments</a>
+        <a href="solution.html" class="opay-nav-item is-active" aria-current="page">Solutions</a>
+        <a href="about.html" class="opay-nav-item">About Us</a>
+      </nav>
+
+      <button
+        type="button"
+        class="opay-menu-toggle"
+        id="opayMenuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="opayNavMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Solutions Main Content -->
+  <main id="solutionsMain">
+
+    <!-- Solutions Hero Banner & Sector Grid -->
+    <section class="sol-banner-section" id="solBannerSection">
+      <img
+        src="assets/handshake-bg.jpg"
+        alt="Business partners shaking hands"
+        class="sol-banner-bg"
+      />
+      <div class="sol-banner-scrim" aria-hidden="true"></div>
+
+      <div class="opay-container sol-banner-inner">
+        <div class="sol-banner-card">
+          <h1 class="sol-banner-heading">
+            <span class="sol-banner-accent">Innovative</span> Payment Solutions<br />
+            for Your Business
+          </h1>
+
+          <div class="sol-banner-rule" aria-hidden="true"></div>
+
+          <p class="sol-banner-copy">
+            By understanding your business models and identifying pain points, OPay Business provides customized/scalable solutions with everywhere products to help you outpace competitors.
+          </p>
+
+          <div class="sol-sector-grid" role="list" aria-label="Business sectors">
+            <button type="button" class="sol-sector-item" data-sector="Field & Warehouse Operations">
+              <img src="static/img/opayimg8.png" alt="Team members with clipboards inspecting goods" />
+            </button>
+
+            <button type="button" class="sol-sector-item" data-sector="Retail & Store Merchandising">
+              <img src="static/img/opayimg9.png" alt="Merchant stocking retail shelves" />
+            </button>
+
+            <button type="button" class="sol-sector-item" data-sector="Supermarkets & Groceries">
+              <img src="static/img/opayimg10.png" alt="Shopper and staff in supermarket aisle" />
+            </button>
+
+            <button type="button" class="sol-sector-item" data-sector="Logistics & Fleet Delivery">
+              <img src="static/img/opayimg11.png" alt="Delivery driver inside commercial truck" />
+            </button>
+
+            <button type="button" class="sol-sector-item" data-sector="Agribusiness & Produce">
+              <img src="static/img/opayimg12.png" alt="Farmer holding fresh produce" />
+            </button>
+
+            <button type="button" class="sol-sector-item" data-sector="Hospitality & Merchants">
+              <img src="static/img/opayimg13.png" alt="Merchants serving customers" />
+            </button>
+          </div>
+
+          <p class="sol-sector-caption" id="solSectorCaption" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Solutions sections will follow here -->
+    <div id="solutionsMoreBlocks"></div>
+
+  </main>
+
+
+<!-- Solutions Value Proposition Grid & Contact OPay CTA -->
+<section class="sol-benefits-section" id="solBenefitsSection">
+  <div class="opay-container">
+
+    <div class="sol-benefits-grid">
+      <!-- Item 1 -->
+      <article class="sol-benefit-item">
+        <div class="sol-benefit-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="6" width="8" height="8" rx="1.5"></rect>
+            <rect x="22" y="6" width="8" height="8" rx="1.5"></rect>
+            <rect x="6" y="22" width="8" height="8" rx="1.5"></rect>
+            <rect x="22" y="22" width="8" height="8" rx="1.5"></rect>
+            <path d="M14 10h8M14 26h8M10 14v8M26 14v8"></path>
+          </svg>
+        </div>
+        <h3 class="sol-benefit-title">Digitize value<br />chains</h3>
+        <p class="sol-benefit-desc">
+          Get different payment collection tools and integration services to meet your specific business needs.
+        </p>
+      </article>
+
+      <!-- Item 2 -->
+      <article class="sol-benefit-item">
+        <div class="sol-benefit-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="7" y="6" width="22" height="18" rx="2.5"></rect>
+            <path d="M14 12v5M22 12v5M10 29h16"></path>
+          </svg>
+        </div>
+        <h3 class="sol-benefit-title">Automate payment<br />collection processes</h3>
+        <p class="sol-benefit-desc">
+          Avoid man-made mistakes and enhance efficiency in collection, settlement & reconciliation.
+        </p>
+      </article>
+
+      <!-- Item 3 -->
+      <article class="sol-benefit-item">
+        <div class="sol-benefit-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 5 7 9.5v8.2c0 7.2 4.7 12.6 11 14.3 6.3-1.7 11-7.1 11-14.3V9.5L18 5z"></path>
+            <path d="m13.5 18 3.2 3.2 6.3-6.4"></path>
+          </svg>
+        </div>
+        <h3 class="sol-benefit-title">Eliminate potential<br />business risks</h3>
+        <p class="sol-benefit-desc">
+          Enhance the security of funds along your business operation journey.
+        </p>
+      </article>
+
+      <!-- Item 4 -->
+      <article class="sol-benefit-item">
+        <div class="sol-benefit-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="6" width="24" height="24" rx="2.5"></rect>
+            <path d="M6 18h12M18 6v12"></path>
+            <circle cx="24" cy="24" r="3.5"></circle>
+            <path d="m26.6 26.6 2.8 2.8"></path>
+          </svg>
+        </div>
+        <h3 class="sol-benefit-title">Expand sales<br />channels</h3>
+        <p class="sol-benefit-desc">
+          Create your online website with ease and manage inventory, sales, and customers anywhere you want.
+        </p>
+      </article>
+
+      <!-- Item 5 -->
+      <article class="sol-benefit-item">
+        <div class="sol-benefit-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 30s-11-6.9-11-15.1A6.4 6.4 0 0 1 18 10a6.4 6.4 0 0 1 11 4.9C29 23.1 18 30 18 30z"></path>
+            <path d="M18 14.5v6M15 17.5h6"></path>
+          </svg>
+        </div>
+        <h3 class="sol-benefit-title">Enhance customer<br />loyalty and improve<br />repeat purchase rate</h3>
+        <p class="sol-benefit-desc">
+          Provide exceptional customer experiences with loyalty programs and reward systems
+        </p>
+      </article>
+
+      <!-- Item 6 (More Solutions) -->
+      <article class="sol-benefit-item">
+        <div class="sol-benefit-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="18" r="12"></circle>
+            <circle cx="13.5" cy="18" r="1" fill="currentColor"></circle>
+            <circle cx="18" cy="18" r="1" fill="currentColor"></circle>
+            <circle cx="22.5" cy="18" r="1" fill="currentColor"></circle>
+          </svg>
+        </div>
+        <h3 class="sol-benefit-title">......</h3>
+      </article>
+    </div>
+
+    <!-- Bottom Contact OPay CTA -->
+    <div class="sol-benefits-cta">
+      <button type="button" class="sol-contact-pill" id="solContactOpayBtn">
+        <span class="sol-phone-ring" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </span>
+        <span>Contact OPay</span>
+      </button>
+      <p class="sol-contact-caption">Get in touch with us to learn more</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact OPay Modal -->
+<div class="sol-modal-backdrop" id="solContactModal" role="dialog" aria-modal="true" aria-labelledby="solContactModalTitle" hidden>
+  <div class="sol-modal-card">
+    <button type="button" class="sol-modal-close" id="closeSolContactModal" aria-label="Close modal">×</button>
+    <h3 id="solContactModalTitle">Contact OPay Business</h3>
+    <p>Tell us about your business and we will tailor the right payment solution for you.</p>
+    <form id="solContactForm" class="sol-modal-form">
+      <input type="text" id="solBusinessName" placeholder="Business Name" required />
+      <input type="tel" id="solPhoneNumber" placeholder="Phone Number" required />
+      <input type="email" id="solEmailAddress" placeholder="Email Address" required />
+      <button type="submit" class="sol-modal-submit">Request Consultation</button>
+    </form>
+  </div>
+</div>
+
+
+
+
+
+
+
+<!-- businessfor solution -->
+
+
+<!-- OPay Business Footer -->
+<footer class="opay-footer" id="opayFooter">
+  <div class="opay-container opay-footer-grid">
+
+    <!-- Left Brand Column -->
+    <div class="opay-footer-brand">
+      <a href="index.html" class="opay-footer-logo" aria-label="OPay Business Home">
+        <span class="opay-footer-logo-top">
+          <span class="opay-footer-ring" aria-hidden="true"></span>
+          <span class="opay-footer-pay">Pay</span>
+        </span>
+        <span class="opay-footer-sub">Business</span>
+      </a>
+    </div>
+
+    <!-- Right Content Column -->
+    <div class="opay-footer-content">
+      <nav class="opay-footer-nav" aria-label="Footer Navigation">
+        <a href="payments.html" class="opay-footer-nav-link">Payments</a>
+        <a href="solutions.html" class="opay-footer-nav-link is-active" aria-current="page">Solutions</a>
+        <a href="index.html#about" class="opay-footer-nav-link">About OPay</a>
+      </nav>
+
+      <div class="opay-footer-line" aria-hidden="true"></div>
+
+      <div class="opay-footer-info-row">
+        <!-- Lagos Address -->
+        <div class="opay-footer-address-block">
+          <p class="opay-footer-city">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"></path>
+              <circle cx="12" cy="11" r="2.2"></circle>
+            </svg>
+            <span>Lagos</span>
+          </p>
+          <p class="opay-footer-street">
+            Alexander House, Plot 9, Dr. Nurudeen Olowopopo Avenue, Central Business District, Alausa 100212, Ikeja, Lagos, Nigeria
+          </p>
+          <p class="opay-footer-branches">35 physical branches nationwide and growing</p>
+        </div>
+
+        <!-- Connect With Us -->
+        <div class="opay-footer-connect">
+          <p class="opay-footer-connect-title">Connect with us</p>
+          <a href="mailto:pos.service@opay-inc.com" class="opay-footer-email" id="footerEmailLink">
+            pos.service@opay-inc.com
+          </a>
+
+          <div class="opay-footer-socials" aria-label="Social links">
+            <a href="mailto:pos.service@opay-inc.com" class="opay-social-box" aria-label="Email OPay Business">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <path d="m3 7 9 6 9-6"></path>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="opay-social-box" aria-label="OPay Business on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"></path>
+              </svg>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="opay-social-box" aria-label="OPay Business on Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M21.5 6.5c-.7.3-1.4.5-2.2.6.8-.5 1.4-1.2 1.7-2.1-.7.4-1.6.8-2.4.9a3.8 3.8 0 0 0-6.5 3.5A10.8 10.8 0 0 1 4.3 5.4a3.8 3.8 0 0 0 1.2 5.1c-.6 0-1.2-.2-1.7-.5v.1c0 1.8 1.3 3.4 3 3.7-.3.1-.7.1-1 .1-.2 0-.5 0-.7-.1.5 1.5 1.9 2.6 3.6 2.6A7.6 7.6 0 0 1 3 18a10.8 10.8 0 0 0 5.8 1.7c7 0 10.8-5.8 10.8-10.8v-.5c.7-.5 1.4-1.2 1.9-1.9z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+
+
+ <!-- business for solutuon -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>

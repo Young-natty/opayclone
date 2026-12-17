@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payments — OPay Business</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="opay-navbar" id="opayNavbar">
+    <div class="opay-container opay-nav-inner">
+      <a href="index.html" class="opay-brand" aria-label="OPay Business Home">
+        <span class="opay-brand-ring" aria-hidden="true"></span>
+        <span class="opay-brand-word">Pay</span>
+        <span class="opay-brand-tag">Business</span>
+      </a>
+
+      <nav class="opay-nav-menu" id="opayNavMenu" aria-label="Primary Navigation">
+        <a href="index.html" class="opay-nav-item">Home</a>
+        <a href="payment.html" class="opay-nav-item is-active" aria-current="page">Payments</a>
+        <a href="solution.html" class="opay-nav-item">Solutions</a>
+        <a href="about.html" class="opay-nav-item">About Us</a>
+      </nav>
+
+      <button
+        type="button"
+        class="opay-menu-toggle"
+        id="opayMenuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="opayNavMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Payments Hero Heading & Divider -->
+  <main class="payments-header-section" id="paymentsHeader">
+    <div class="opay-container">
+      <div class="payments-banner-box">
+        <h1 class="payments-banner-title">
+          Upgrade Your Business with OPay<br />
+          <span class="payments-banner-green">Omnichannel</span> Payments
+        </h1>
+        <hr class="payments-banner-line" />
+      </div>
+    </div>
+  </main>
+<!-- Payment Products Alternating Showcase -->
+<section class="payment-products-section" id="paymentProducts">
+  <div class="opay-container">
+
+    <!-- 1. POS Terminals (Copy Left, Image Right) -->
+    <div class="product-row">
+      <div class="product-info">
+        <h2 class="product-title">POS Terminals</h2>
+        <p class="product-subtitle">Get POS terminals that meet your specific needs</p>
+        <ul class="product-list">
+          <li>Reliable network uptime and competitive transaction charges</li>
+          <li>No delay in receiving payments</li>
+          <li>Automated dispute resolution</li>
+          <li>Durable hardware & strong battery</li>
+          <li>EOD reports for easier reconciliation</li>
+          <li>Bill payments & more value-added services</li>
+        </ul>
+        <button type="button" class="pos-cta-btn" id="applyPosBtn">Apply for POS</button>
+      </div>
+
+      <div class="product-visual">
+        <img
+          src="static/img/opayimg1.png"
+          alt="OPay POS terminals lineup on white pedestals"
+        />
+      </div>
+    </div>
+
+    <!-- 2. Transfer Number (Image Left, Copy Right) -->
+    <div class="product-row product-row--reverse">
+      <div class="product-visual">
+        <img
+          src="static/img/opayimg2.png"
+          alt="OPay Business Pay with Bank Transfer counter standee"
+        />
+      </div>
+
+      <div class="product-info">
+        <h2 class="product-title">Transfer Number</h2>
+        <p class="product-subtitle">Receive transfers in a safer & faster way</p>
+        <ul class="product-list">
+          <li>Receive funds safely with masked accounts</li>
+          <li>Instant voice notifications</li>
+          <li>Reliable, high-success-rate transactions</li>
+          <li>Instant confirmation by merchant branch employees</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 3. OPay Business App (Copy Left, Image Right) -->
+    <div class="product-row">
+      <div class="product-info">
+        <h2 class="product-title">OPay Business App</h2>
+        <p class="product-subtitle">Manage your business at your fingertips</p>
+        <ul class="product-list">
+          <li>Collect Payments via multiple channels</li>
+          <li>Check transaction history & details in real-time</li>
+          <li>Manage branches, employees & customers</li>
+          <li>Get access to online sales & more value-added services</li>
+        </ul>
+        <a
+          href="https://play.google.com/store"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="gplay-badge"
+          aria-label="Get it on Google Play"
+        >
+          <svg class="gplay-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#4285F4" d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1z"/>
+            <path fill="#34A853" d="m16 15.6-3.1-3.1v-.2L16 9.2l.1.1 3.6 2.1c1 .6 1 1.5 0 2.1l-3.6 2.1-.1 0z"/>
+            <path fill="#FBBC05" d="M16.1 15.5 12.9 12.3 3.6 21.6c.3.4.9.4 1.6 0l10.9-6.1z"/>
+            <path fill="#EA4335" d="M16.1 9.3 5.2 3.2c-.7-.4-1.3-.4-1.6 0l9.3 9.3 3.2-3.2z"/>
+          </svg>
+          <span class="gplay-copy">
+            <small>GET IT ON</small>
+            <strong>Google Play</strong>
+          </span>
+        </a>
+      </div>
+
+      <div class="product-visual">
+        <img
+          src="static/img/opayimg3.png"
+          alt="Hand holding smartphone displaying the OPay Business App"
+        />
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Apply for POS Modal -->
+<div class="pos-modal-backdrop" id="posModal" role="dialog" aria-modal="true" aria-labelledby="posModalHeading" hidden>
+  <div class="pos-modal-dialog">
+    <button type="button" class="pos-modal-close" id="closePosModal" aria-label="Close modal">×</button>
+    <h3 id="posModalHeading">Apply for OPay POS</h3>
+    <p>Fill in your business details and our team will reach out shortly.</p>
+    <form id="posApplicationForm" class="pos-modal-form">
+      <input type="text" id="merchantBusinessName" placeholder="Business Name" required />
+      <input type="tel" id="merchantPhone" placeholder="Phone Number" required />
+      <input type="email" id="merchantEmail" placeholder="Email Address" required />
+      <button type="submit" class="pos-cta-btn pos-cta-btn--full">Submit Application</button>
+    </form>
+  </div>
+</div>
+<!-- Online Payments For Everyone & Professional Dashboard -->
+<section class="online-suite-section" id="onlineSuiteSection">
+  <div class="opay-container">
+
+    <!-- Online Payments For Everyone -->
+    <div class="online-gateway-block">
+      <h2 class="section-heading-navy">Online Payments For Everyone</h2>
+
+      <div class="gateway-cards-grid">
+        <article class="gateway-card">
+          <img
+            src="static/img/opayimg4.png"
+            alt="Customer holding payment card and tablet"
+            class="gateway-card-img"
+          />
+          <div class="gateway-card-scrim">
+            <h3>Full suite of payment options</h3>
+            <p>Accept payments anytime and everywhere. Payments are made easier with OPay.</p>
+          </div>
+        </article>
+
+        <article class="gateway-card">
+          <img
+            src="static/img/opayimg5.png"
+            alt="Security specialist reviewing fraud protection analytics"
+            class="gateway-card-img"
+          />
+          <div class="gateway-card-scrim">
+            <h3>Fraud detection</h3>
+            <p>We enable Level 1 PCI compliance and set custom fraud protections.</p>
+          </div>
+        </article>
+
+        <article class="gateway-card">
+          <img
+            src="static/img/opayimg6.png"
+            alt="Customer care specialist with headset"
+            class="gateway-card-img"
+          />
+          <div class="gateway-card-scrim">
+            <h3>24/7 customer care</h3>
+            <p>Our team of experts are ready to handle your concerns according to your business models all day long.</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="gateway-subtext">
+        Let your customers choose their preferred payment methods and accept payments anytime, everywhere.
+      </p>
+
+      <button type="button" class="gateway-action-link" id="openGatewayModalBtn">
+        Apply for OPay Online Gateway >
+      </button>
+    </div>
+
+    <!-- Professional Dashboard & Business Operations -->
+    <div class="dashboard-intel-block">
+      <h2 class="section-heading-navy">
+        Get A <span class="accent-green">Professional Dashboard</span> with<br />
+        Visualizations & Business Intelligence
+      </h2>
+
+      <div class="dashboard-preview-box">
+        <img
+          src="static/img/opayimg7.png"
+          alt="Laptop displaying OPay Business analytics dashboard"
+        />
+      </div>
+
+      <h3 class="ops-heading">
+        Digitalize the way you handle your business<br />
+        operations
+      </h3>
+
+      <div class="ops-tiles-grid">
+        <div class="ops-tile">
+          <span class="ops-tile-icon" aria-hidden="true">🎯</span>
+          <p>Real-time performance tracking & regular reports</p>
+        </div>
+
+        <div class="ops-tile">
+          <span class="ops-tile-icon" aria-hidden="true">🏢</span>
+          <p>Branch and employee management with ease</p>
+        </div>
+
+        <div class="ops-tile">
+          <span class="ops-tile-icon" aria-hidden="true">🔄</span>
+          <p>Corporate funds management & flexible settlement configuration</p>
+        </div>
+
+        <div class="ops-tile">
+          <span class="ops-tile-icon" aria-hidden="true">⊞</span>
+          <p>Payroll management & more value-added services</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Online Gateway Modal -->
+<div class="gateway-modal-backdrop" id="gatewayModal" role="dialog" aria-modal="true" aria-labelledby="gatewayModalTitle" hidden>
+  <div class="gateway-modal-card">
+    <button type="button" class="gateway-modal-close" id="closeGatewayModal" aria-label="Close modal">×</button>
+    <h3 id="gatewayModalTitle">Apply for OPay Online Gateway</h3>
+    <p>Share your business details to activate online payments and dashboard access.</p>
+    <form id="gatewayApplicationForm" class="gateway-modal-form">
+      <input type="text" id="gatewayBusinessName" placeholder="Business Name" required />
+      <input type="email" id="gatewayBusinessEmail" placeholder="Business Email" required />
+      <input type="url" id="gatewayWebsite" placeholder="Website or Store Link (optional)" />
+      <button type="submit" class="gateway-submit-btn">Submit Request</button>
+    </form>
+  </div>
+</div>
+<!-- Business Insights & Contact OPay CTA -->
+<section class="insights-cta-section" id="businessInsightsCta">
+  <div class="opay-container">
+    <div class="insights-cta-box">
+      <h2 class="insights-cta-heading">Get insights about your business</h2>
+
+      <p class="insights-cta-copy">
+        Access a comprehensive data analysis of your business to help you discover your business opportunities and customer purchase behaviour. Save time, boost sales and earn more money by getting insights on your best-selling products and highest-spending customers.
+      </p>
+
+      <button type="button" class="contact-opay-pill" id="contactOpayInsightsBtn">
+        <span class="contact-phone-ring" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </span>
+        <span>Contact OPay</span>
+      </button>
+
+      <p class="insights-cta-footer-note">Get in touch with us to learn more</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact OPay Modal -->
+<div class="insights-modal-backdrop" id="insightsContactModal" role="dialog" aria-modal="true" aria-labelledby="insightsModalTitle" hidden>
+  <div class="insights-modal-card">
+    <button type="button" class="insights-modal-close" id="closeInsightsModal" aria-label="Close modal">×</button>
+    <h3 id="insightsModalTitle">Contact OPay Business</h3>
+    <p>Leave your contact details and our team will share business insights and setup options.</p>
+    <form id="insightsContactForm" class="insights-modal-form">
+      <input type="text" id="insightsBusinessName" placeholder="Business Name" required />
+      <input type="tel" id="insightsPhoneNumber" placeholder="Phone Number" required />
+      <input type="email" id="insightsEmailAddress" placeholder="Email Address" required />
+      <button type="submit" class="insights-submit-btn">Send Message</button>
+    </form>
+  </div>
+</div>
+<!-- OPay Business Footer -->
+<footer class="opay-footer" id="opayFooter">
+  <div class="opay-container opay-footer-grid">
+
+    <!-- Left Brand Column -->
+    <div class="opay-footer-brand">
+      <a href="index.html" class="opay-footer-logo" aria-label="OPay Business Home">
+        <span class="opay-footer-logo-top">
+          <span class="opay-footer-ring" aria-hidden="true"></span>
+          <span class="opay-footer-pay">Pay</span>
+        </span>
+        <span class="opay-footer-sub">Business</span>
+      </a>
+    </div>
+
+    <!-- Right Content Column -->
+    <div class="opay-footer-content">
+      <nav class="opay-footer-nav" aria-label="Footer Navigation">
+        <a href="payments.html" class="opay-footer-nav-link is-active">Payments</a>
+        <a href="index.html#solutions" class="opay-footer-nav-link">Solutions</a>
+        <a href="index.html#about" class="opay-footer-nav-link">About OPay</a>
+      </nav>
+
+      <div class="opay-footer-line" aria-hidden="true"></div>
+
+      <div class="opay-footer-info-row">
+        <!-- Lagos Address -->
+        <div class="opay-footer-address-block">
+          <p class="opay-footer-city">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"></path>
+              <circle cx="12" cy="11" r="2.2"></circle>
+            </svg>
+            <span>Lagos</span>
+          </p>
+          <p class="opay-footer-street">
+            Alexander House, Plot 9, Dr. Nurudeen Olowopopo Avenue, Central Business District, Alausa 100212, Ikeja, Lagos, Nigeria
+          </p>
+          <p class="opay-footer-branches">35 physical branches nationwide and growing</p>
+        </div>
+
+        <!-- Connect With Us -->
+        <div class="opay-footer-connect">
+          <p class="opay-footer-connect-title">Connect with us</p>
+          <a href="mailto:pos.service@opay-inc.com" class="opay-footer-email" id="footerEmailLink">
+            pos.service@opay-inc.com
+          </a>
+
+          <div class="opay-footer-socials" aria-label="Social links">
+            <a href="mailto:pos.service@opay-inc.com" class="opay-social-box" aria-label="Email OPay Business">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <path d="m3 7 9 6 9-6"></path>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="opay-social-box" aria-label="OPay Business on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"></path>
+              </svg>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="opay-social-box" aria-label="OPay Business on Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M21.5 6.5c-.7.3-1.4.5-2.2.6.8-.5 1.4-1.2 1.7-2.1-.7.4-1.6.8-2.4.9a3.8 3.8 0 0 0-6.5 3.5A10.8 10.8 0 0 1 4.3 5.4a3.8 3.8 0 0 0 1.2 5.1c-.6 0-1.2-.2-1.7-.5v.1c0 1.8 1.3 3.4 3 3.7-.3.1-.7.1-1 .1-.2 0-.5 0-.7-.1.5 1.5 1.9 2.6 3.6 2.6A7.6 7.6 0 0 1 3 18a10.8 10.8 0 0 0 5.8 1.7c7 0 10.8-5.8 10.8-10.8v-.5c.7-.5 1.4-1.2 1.9-1.9z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>

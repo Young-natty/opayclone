@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OPay Business — Reliable, Fast & Safe Payments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="OPay Business Home">
+        <img
+          src="assets/opay-logo.png"
+          alt="OPay Business Logo"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+        />
+        <span class="logo-fallback" style="display: none;">
+          <span class="logo-mark">O</span><strong>Pay</strong> <small>Business</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="payment.html" class="nav-link">Payments</a>
+        <a href="solution.html" class="nav-link">Solutions</a>
+        <a href="about.html" class="nav-link">About Us</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 2. Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title">Reliable, Fast &<br />Safe Payments</h1>
+        <p class="hero-subtitle">Get omnichannel payment solutions to grow<br />your business better!</p>
+        <button class="btn-primary" id="contactBtn" type="button">Contact Us</button>
+
+        <div class="regulatory-badges">
+          <span class="badge-item">Licensed by <strong>CBN</strong></span>
+          <span class="divider" aria-hidden="true">|</span>
+          <span class="badge-item">Insured by <strong class="ndic-text">NDIC</strong></span>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <img src="static/img/headimg.png" alt="OPay POS terminal held in hand" class="hero-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Solutions / Payments Grid -->
+  <section class="solutions-section" id="payments">
+    <div class="container" id="solutions">
+      <div class="solutions-grid">
+
+        <article class="solution-card">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80"
+              alt="Omnichannel Payments"
+            />
+          </div>
+          <h2 class="card-title">Omnichannel Payments</h2>
+          <p class="card-desc">Make payment collection safer, easier and faster via multiple channels</p>
+        </article>
+
+        <article class="solution-card">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80"
+              alt="Industrial Payment Solutions"
+            />
+          </div>
+          <h2 class="card-title">Industrial Payment Solutions</h2>
+          <p class="card-desc">Get a customized payment solution for your business</p>
+        </article>
+
+        <article class="solution-card">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=800&q=80"
+              alt="Banking & Bill Payments"
+            />
+          </div>
+          <h2 class="card-title">Banking & Bill Payments</h2>
+          <p class="card-desc">Enjoy financial inclusion and efficiency with a nationwide banking agent network</p>
+        </article>
+
+        <article class="solution-card">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80"
+              alt="Online Sales & Marketing"
+            />
+          </div>
+          <h2 class="card-title">Online Sales & Marketing</h2>
+          <p class="card-desc">Expand your sales channels from offline to online</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Trusted Partners Section -->
+  <section class="partners-section" id="about">
+    <div class="container">
+      <h2 class="partners-heading">
+        Trusted by over <span class="highlight-green">1,000,000</span><br />
+        businesses across Nigeria
+      </h2>
+
+      <div class="partners-grid">
+        <div class="partner-logo">GUINNESS</div>
+        <div class="partner-logo fedex">Fed<span>Ex</span></div>
+        <div class="partner-logo genesis">GENESIS</div>
+        <div class="partner-logo shafa">Shafa</div>
+        <div class="partner-logo filmhouse">filmhouse</div>
+        <div class="partner-logo medplus">+ medplus</div>
+        <div class="partner-logo hmedix">H-MEDIX</div>
+        <div class="partner-logo marketsquare">market square</div>
+        <div class="partner-logo kilimanjaro">Kilimanjaro</div>
+        <div class="partner-logo electromart">ELECTROMART</div>
+        <div class="partner-logo netpharmacy">netpharmacy</div>
+        <div class="partner-logo more-text">and more...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Contact Modal -->
+  <div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal" type="button" aria-label="Close modal">×</button>
+      <h2 id="modalTitle">Get Started with OPay Business</h2>
+      <p>Leave your details and our team will reach out to set up your business payment solution.</p>
+      <form id="contactForm">
+        <label class="sr-only" for="businessName">Business Name</label>
+        <input id="businessName" type="text" placeholder="Business Name" required />
+
+        <label class="sr-only" for="businessEmail">Business Email</label>
+        <input id="businessEmail" type="email" placeholder="Business Email" required />
+
+        <label class="sr-only" for="businessPhone">Phone Number</label>
+        <input id="businessPhone" type="tel" placeholder="Phone Number" required />
+
+        <button type="submit" class="btn-primary full-width">Submit Request</button>
+      </form>
+    </div>
+  </div>
+<!-- Testimonials & Join Us Section -->
+<section class="testimonials-section" id="testimonials">
+  <div class="container">
+    <div class="testimonials-grid" id="testimonialsGrid">
+
+      <!-- Card 1 -->
+      <article class="testimonial-card">
+        <div class="testimonial-header">
+          <h3 class="testimonial-author">Joshua</h3>
+          <span class="quote-mark" aria-hidden="true">”</span>
+        </div>
+        <p class="testimonial-text">
+          Kudos to OPay. I've been using OPay for two years now and I must say their transfer services are seamless and swift.
+        </p>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="testimonial-card">
+        <div class="testimonial-header">
+          <h3 class="testimonial-author">Ifeanyi</h3>
+          <span class="quote-mark" aria-hidden="true">”</span>
+        </div>
+        <p class="testimonial-text">
+          I'm giving OPay five stars because of its seamless services! The best experience so far.
+        </p>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="testimonial-card">
+        <div class="testimonial-header">
+          <h3 class="testimonial-author">Ibrahim</h3>
+          <span class="quote-mark" aria-hidden="true">”</span>
+        </div>
+        <p class="testimonial-text">
+          OPay helps make my daily business easier with its POS machines. The collection is fast and it drops to my account instantly.
+        </p>
+      </article>
+
+    </div>
+
+    <!-- Mobile Slider Dots (Visible on small screens) -->
+    <div class="testimonial-dots" id="testimonialDots" aria-label="Testimonial slides"></div>
+
+    <!-- Bottom Call-to-Action Heading -->
+    <div class="cta-banner">
+      <h2 class="cta-heading">Join Us & Grow Your Business Faster</h2>
+    </div>
+  </div>
+</section>
+<!-- Contact OPay Pill Button -->
+<div class="contact-opay-wrap">
+  <button class="contact-opay-btn" id="contactOpayBtn" type="button" aria-label="Contact OPay">
+    <span class="contact-opay-ring" aria-hidden="true">
+      <svg class="contact-opay-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+    </span>
+    <span class="contact-opay-label">Contact OPay</span>
+  </button>
+</div>
+<!-- Footer Section -->
+<footer class="site-footer" id="footer">
+  <div class="container footer-container">
+
+    <!-- Left Brand Column -->
+    <div class="footer-brand">
+      <a href="#home" class="footer-logo" aria-label="OPay Business Home">
+        <span class="footer-logo-mark" aria-hidden="true">O</span>
+        <span class="footer-logo-name">Pay</span>
+        <span class="footer-logo-sub">Business</span>
+      </a>
+    </div>
+
+    <!-- Right Columns: Top Nav Row + Bottom Details Row -->
+    <div class="footer-main">
+      <div class="footer-nav-row">
+        <a href="#payments" class="footer-heading-link">Payments</a>
+        <a href="#solutions" class="footer-heading-link">Solutions</a>
+        <a href="#about" class="footer-heading-link">About OPay</a>
+      </div>
+
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <div class="footer-details-row">
+        <div class="footer-location">
+          <p class="footer-location-title">
+            <span class="pin-icon" aria-hidden="true">📍</span>
+            <span>Lagos</span>
+          </p>
+          <p class="footer-address">
+            Alexander House, Plot 9, Dr. Nurudeen Olowopopo Avenue, Central Business District, Alausa 100212, Ikeja, Lagos, Nigeria
+          </p>
+          <p class="footer-branches">35 physical branches nationwide and growing</p>
+        </div>
+
+        <div class="footer-contact">
+          <p class="footer-contact-label">Connect with us</p>
+          <a href="mailto:pos.service@opay-inc.com" class="footer-email">pos.service@opay-inc.com</a>
+          <div class="footer-socials" aria-label="Social media links">
+            <a href="mailto:pos.service@opay-inc.com" class="social-btn" aria-label="Email OPay Business">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="OPay Business on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M13.5 22v-8.2h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.5v3.2h2.8V22h3.2z"></path>
+              </svg>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="OPay Business on Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
